@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <style>
+    html,
+    body {
+      margin: 0;
+      background: transparent;
+      overflow: hidden;
+    }
+
+    #pet {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: bottom center;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+      image-rendering: pixelated;
+      transform-origin: center;
+    }
+  </style>
+</head>
+
+<body>
+  <img id="pet" draggable="false" />
+  <script src="./pet.js"></script>
+</body>
+
+</html>

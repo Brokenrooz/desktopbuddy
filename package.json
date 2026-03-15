@@ -1,0 +1,40 @@
+{
+  "name": "desktop-buddy",
+  "version": "1.0.8",
+  "author": "Brokenrooz",
+  "description": "Electron desktop pet (run/sleep) on chosen monitor; uses transparent .gif local downloads.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.db.rooz",
+    "productName": "desktop-buddy",
+    "executableName": "db",
+    "asar": true,
+    "asarUnpack": [
+      "assets/**"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "assets/protos.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "artifactName": "rooz.${ext}"
+  }
+}
