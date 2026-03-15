@@ -1,0 +1,43 @@
+Contributing
+
+Thanks for contributing to Desktop-Buddy.
+This project is a small Electron “desktop pet” overlay: transparent, always-on-top, themeable GIF buddy that hangs out on your taskbar (often on a second monitor). Keep it lightweight, predictable, and not cursed.
+
+Rules
+No private data.
+Don’t commit personal paths, usernames, system dumps, logs with identifying info, or machine-specific configs.
+If you share screenshots/logs for debugging, redact anything sensitive.
+
+No shady system behavior.
+No keylogging, input injection, window hooking, overlay injection into other processes, memory reads/writes, or “anti-cheat evasion” nonsense.
+This is a harmless overlay app, not malware cosplay.
+
+Keep changes focused.
+One PR = one feature/fix.
+Don’t mix refactors, UI tweaks, and new feature work in the same PR unless it’s unavoidable and clearly explained.
+
+Preserve existing intent + comments.
+Don’t delete comments, “weird-looking” guard code, or intentional quirks unless the maintainer asks.
+If you must remove something for correctness, call it out explicitly in the PR.
+
+Patch-style edits preferred.
+Small, targeted diffs > wholesale rewrites.
+If you must rewrite a file, explain why and keep the diff reviewable.
+
+Themes must follow the contract.
+Each theme lives in assets/themes/<theme-id>/
+Required: sleep.gif
+Optional: meta.json (per-theme tuning like yPad, size, facing)
+Keep filenames exact and lowercase.
+
+Install:
+Powershell or VS Code
+git clone <repo-url>
+cd desktopbuddy
+npm install
+
+Run:
+npm start
+
+Package:
+npm run dist
